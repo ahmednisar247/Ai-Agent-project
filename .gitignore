@@ -3,4 +3,7 @@
 __pycache__/
 *.pyc
 data/*
-!data/.gitkeep
+!data/.gitkeepmcp_servers.json
+secrets/
+token.json
+mcp_servers.json
